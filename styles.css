@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  overflow: hidden; /* No scrolling */
+}
+
+/* ===== DIAGONAL BACKGROUND ===== */
+
+.diagonal-bands {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    linear-gradient(120deg,
+      #000000 0%,
+      #000000 34%,
+
+      #3a3a3a 34%,
+      #3a3a3a 37%,
+
+      #2ea3d4 37%,
+      #2ea3d4 43%,
+
+      #bfbfbf 43%,
+      #bfbfbf 46%,
+
+      #e6e6e6 46%,
+      #e6e6e6 100%);
+}
+
+/* ===== MAIN LAYOUT (RIGHT SIDE) ===== */
+
+.main {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;   /* Move content right */
+  align-items: center;
+  padding-right: 8%;           /* Space from right edge */
+}
+
+/* ===== CONTENT BOX ===== */
+
+.content-center {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+/* ===== PROFILE IMAGE ===== */
+
+.profile {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #2ea3d4;
+  margin-bottom: 12px;
+}
+
+/* ===== TITLE ===== */
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+/* ===== CARDS ===== */
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: black;
+
+  background: #7cc04b;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 15px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
